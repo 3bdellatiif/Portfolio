@@ -1,5 +1,5 @@
-/// <reference types="@nuxtjs/color-mode" />
 /// <reference types="@nuxtjs/tailwindcss" />
+/// <reference types="@nuxtjs/color-mode" />
 /// <reference types="@nuxt/fonts" />
 /// <reference types="@nuxt/devtools" />
 /// <reference types="@nuxt/telemetry" />
