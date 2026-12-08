@@ -3,10 +3,8 @@ export default defineNuxtConfig({
   modules: ["@nuxtjs/tailwindcss", "@nuxtjs/color-mode", "@nuxt/fonts"],
   css: ["~/assets/css/main.css"],
 
-  // Adds a `dark` / `light` class to <html> before first paint (no flash).
   colorMode: { classSuffix: "", preference: "system", fallback: "dark" },
 
-  // `npm run generate` → plain static files, host anywhere.
   routeRules: { "/": { prerender: true } },
   nitro: {
     preset: "static",

@@ -48,9 +48,9 @@
       <!-- Links List -->
       <div class="w-full flex flex-col gap-3">
         <ContactItem
-          :link="link"
-          v-for="link in owner.contact"
-          :key="link.title"
+          :item="item"
+          v-for="item in owner.contact"
+          :key="item.title"
         />
       </div>
     </div>

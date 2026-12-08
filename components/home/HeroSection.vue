@@ -24,7 +24,7 @@ const { owner } = usePortfolio();
         class="max-w-3xl text-5xl font-semibold leading-[1.05] md:text-7xl"
       >
         {{ owner.headline }}
-        <span class="block text-muted">{{ owner.tagline }}</span>
+        <span class="block text-muted">{{ owner.title }}</span>
       </h1>
       <p data-hero class="mt-8 max-w-xl text-lg">{{ owner.blurb }}</p>
       <div data-hero class="mt-10 flex flex-wrap gap-3">

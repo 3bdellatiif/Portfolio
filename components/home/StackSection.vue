@@ -1,5 +1,6 @@
 <script setup>
 const { tech } = usePortfolio();
+import { Icon } from "@iconify/vue";
 const hover = (icon) => {
   const n = parseInt(icon?.hex ?? "000000", 16);
   const brightness =
@@ -21,21 +22,11 @@ const hover = (icon) => {
         data-reveal
         class="surface group flex flex-col items-center gap-4 px-4 py-7"
       >
-        <span
+        <Icon
           v-if="t.icon"
-          class="w-10 aspect-square bg-muted"
-          :style="{
-            maskImage: `url(${t.icon})`,
-            WebkitMaskImage: `url(${t.icon})`,
-            maskRepeat: 'no-repeat',
-            WebkitMaskRepeat: 'no-repeat',
-            maskPosition: 'center',
-            WebkitMaskPosition: 'center',
-            maskSize: 'contain',
-            WebkitMaskSize: 'contain',
-          }"
-          role="img"
-          :aria-label="`${t.name} logo`"
+          class="aspect-square"
+          :icon="t.icon"
+          width="40"
         />
 
         <span

@@ -2,53 +2,48 @@ const owner = {
   name: "3bdellatiif",
   title: "Front end Engineer",
   headline: "Abdelrahman Abdullatiif",
-  tagline: "Front end Engineer",
+  // tagline: "Front end Engineer",
   blurb:
     "Software engineering student skilled in web development, responsive SPAs, and RESTful API integration.Fast-learning problem solver seeking an opportunity to contribute to impactful projects while expanding technical expertise..",
   contact: [
     {
       title: "GitHub",
-      icon: "https://api.iconify.design/mdi:github.svg?color=%23ffffff",
+      icon: "mdi:github",
       url: "https://github.com/3bdellatiif",
     },
     {
       title: "LinkedIn",
-      icon: "https://api.iconify.design/mdi:linkedin.svg?color=%23ffffff",
+      icon: "mdi:linkedin",
       url: "https://www.linkedin.com/in/3bdellatiif",
     },
     {
       title: "Email",
-      icon: "https://api.iconify.design/mdi:email-outline.svg?color=%23ffffff",
+      icon: "mdi:email-outline",
       url: "mailto:abdelrahmanlatif04@gmail.com",
     },
     {
-      title: "X (Twitter)",
-      icon: "https://api.iconify.design/ri:twitter-x-fill.svg?color=%23ffffff",
-      url: "http://x.com/3bdellatiif/",
-    },
-    {
       title: "Whatsapp",
-      icon: "https://api.iconify.design/mdi:whatsapp.svg?color=%23ffffff",
+      icon: "mdi:whatsapp",
       url: "https://wa.me/01157933363",
     },
     {
       title: "portfolio",
-      icon: "https://api.iconify.design/lucide:globe.svg?color=%23ffffff",
+      icon: "lucide:globe",
       url: "/",
     },
   ],
 };
 
-const tech = [
-  { name: "HTML", icon: "https://cdn.simpleicons.org/html5" },
-  { name: "CSS", icon: "https://cdn.simpleicons.org/css" },
-  { name: "JavaScript", icon: "https://cdn.simpleicons.org/javascript" },
-  { name: "TypeScript", icon: "https://cdn.simpleicons.org/typescript" },
-  { name: "Vue 3", icon: "https://cdn.simpleicons.org/vuedotjs" },
-  { name: "Nuxt", icon: "https://cdn.simpleicons.org/nuxt" },
-  { name: "Tailwind CSS", icon: "https://cdn.simpleicons.org/tailwindcss" },
-  { name: "Bootstrap CSS", icon: "https://cdn.simpleicons.org/bootstrap" },
-  { name: "Python", icon: "https://cdn.simpleicons.org/python" },
+export const tech = [
+  { name: "HTML", icon: "simple-icons:html5" },
+  { name: "CSS", icon: "simple-icons:css" },
+  { name: "JavaScript", icon: "simple-icons:javascript" },
+  { name: "TypeScript", icon: "simple-icons:typescript" },
+  { name: "Vue 3", icon: "simple-icons:vuedotjs" },
+  { name: "Nuxt", icon: "simple-icons:nuxt" },
+  { name: "Tailwind CSS", icon: "simple-icons:tailwindcss" },
+  { name: "Bootstrap CSS", icon: "simple-icons:bootstrap" },
+  { name: "Python", icon: "simple-icons:python" },
 ];
 
 const projects = [
