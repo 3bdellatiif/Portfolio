@@ -1,12 +1,6 @@
 <script setup>
 const { tech } = usePortfolio();
 import { Icon } from "@iconify/vue";
-const hover = (icon) => {
-  const n = parseInt(icon?.hex ?? "000000", 16);
-  const brightness =
-    ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000;
-  return brightness < 40 ? "rgb(var(--c-fg))" : `#${icon.hex}`;
-};
 </script>
 
 <template>
@@ -22,12 +16,7 @@ const hover = (icon) => {
         data-reveal
         class="surface group flex flex-col items-center gap-4 px-4 py-7"
       >
-        <Icon
-          v-if="t.icon"
-          class="aspect-square"
-          :icon="t.icon"
-          width="40"
-        />
+        <Icon v-if="t.icon" class="aspect-square" :icon="t.icon" width="40" />
 
         <span
           v-else

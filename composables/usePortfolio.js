@@ -1,6 +1,6 @@
 const owner = {
   name: "3bdellatiif",
-  title: "Front end Engineer",
+  title: "Software Engineer",
   headline: "Abdelrahman Abdullatiif",
   // tagline: "Front end Engineer",
   blurb:
