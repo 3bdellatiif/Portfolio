@@ -1,0 +1,24 @@
+export default defineNuxtConfig({
+  compatibilityDate: "2026-12-01",
+
+  modules: ["@nuxtjs/tailwindcss", "@nuxt/icon"],
+  css: ["~/assets/css/main.css"],
+
+  typescript: { strict: true },
+
+  runtimeConfig: {
+    public: { siteUrl: "" }, // set with NUXT_PUBLIC_SITE_URL
+  },
+
+  app: {
+    head: {
+      htmlAttrs: { lang: "en" },
+      link: [
+        {
+          rel: "stylesheet",
+          href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap",
+        },
+      ],
+    },
+  },
+});
