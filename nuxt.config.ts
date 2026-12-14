@@ -9,7 +9,10 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: { siteUrl: "" }, // set with NUXT_PUBLIC_SITE_URL
   },
-
+  nitro: {
+    preset: "cloudflare_module",
+    cloudflare: { deployConfig: true, nodeCompat: true },
+  },
   app: {
     head: {
       htmlAttrs: { lang: "en" },

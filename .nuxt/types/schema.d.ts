@@ -14,6 +14,10 @@ import { NuxtModule, ModuleDependencyMeta } from '@nuxt/schema'
    nitro: {
       envPrefix: string,
    },
+
+   icon: {
+      serverKnownCssClasses: Array<any>,
+   },
   }
   interface SharedPublicRuntimeConfig {
    siteUrl: string,

@@ -3,7 +3,6 @@ import { profile } from '~/data/portfolio'
 </script>
 <template>
   <div class="wrap py-16 md:py-32">
-    <span class="flex items-center gap-2.5 text-sm text-accent before:h-px before:w-7 before:bg-accent">Portfolio 2026</span>
     <h1 class="mt-4 font-display text-[clamp(2.6rem,9vw,6.4rem)] font-extrabold leading-[.95] tracking-tighter">
       <span class="block">{{ profile.first }}</span><span class="text-outline block pb-2">{{ profile.last }}</span>
     </h1>
