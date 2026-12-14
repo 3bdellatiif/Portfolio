@@ -81,5 +81,6 @@ onMounted(() => {
       </div>
       <ContactForm />
     </section>
+    <BackToTopBtn />
   </main>
 </template>

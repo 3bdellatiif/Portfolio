@@ -10,8 +10,7 @@ import { profile } from '~/data/portfolio'
     <p class="mt-4 max-w-[52ch] text-lg text-muted">{{ profile.bio }}</p>
     <div class="mt-8 flex flex-wrap gap-3">
       <NuxtLink class="btn btn-primary" to="/#projects">See selected work</NuxtLink>
-      <NuxtLink class="btn" to="/#contact">Get in touch</NuxtLink>
+      <NuxtLink class="btn" to="/links">Get in touch</NuxtLink>
     </div>
-    <p class="mt-8 flex items-center gap-2 font-semibold"><i class="h-2 w-2 animate-pulse rounded-full bg-accent motion-reduce:animate-none" />{{ profile.status }}</p>
   </div>
 </template>

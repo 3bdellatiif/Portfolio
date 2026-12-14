@@ -10,9 +10,7 @@ useSeoMeta({ title: `Links, ${profile.first} ${profile.last}` });
       <img
         src="https://github.com/3bdellatiif.png?size=200"
         :alt="`${profile.first} ${profile.last}`"
-        width="96"
-        height="96"
-        class="mx-auto h-24 w-24 rounded-full border border-line object-cover"
+        class="mx-auto aspect-square w-32 rounded-full border border-line object-cover"
       />
       <h1 class="font-display text-2xl font-bold">
         {{ profile.first }} {{ profile.last }}

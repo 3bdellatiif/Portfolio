@@ -14,6 +14,7 @@ type HydrationStrategies = {
 type LazyComponent<T> = DefineComponent<HydrationStrategies, {}, {}, {}, {}, {}, {}, { hydrated: () => void }> & T
 
 interface _GlobalComponents {
+  BackToTopBtn: typeof import("../../components/BackToTopBtn.vue")['default']
   ContactForm: typeof import("../../components/ContactForm.vue")['default']
   HeroSection: typeof import("../../components/HeroSection.vue")['default']
   SceneCanvas: typeof import("../../components/SceneCanvas.client.vue")['default']
@@ -41,6 +42,7 @@ interface _GlobalComponents {
   Html: typeof import("../../node_modules/nuxt/dist/head/runtime/components")['Html']
   Body: typeof import("../../node_modules/nuxt/dist/head/runtime/components")['Body']
   NuxtIsland: typeof import("../../node_modules/nuxt/dist/app/components/nuxt-island")['default']
+  LazyBackToTopBtn: LazyComponent<typeof import("../../components/BackToTopBtn.vue")['default']>
   LazyContactForm: LazyComponent<typeof import("../../components/ContactForm.vue")['default']>
   LazyHeroSection: LazyComponent<typeof import("../../components/HeroSection.vue")['default']>
   LazySceneCanvas: LazyComponent<typeof import("../../components/SceneCanvas.client.vue")['default']>
