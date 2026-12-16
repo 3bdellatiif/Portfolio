@@ -3,7 +3,7 @@ import { Server } from 'node:http';
 import { resolve, dirname, join } from 'node:path';
 import nodeCrypto from 'node:crypto';
 import { parentPort, threadId } from 'node:worker_threads';
-import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, getResponseHeader, createError, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, removeResponseHeader, getResponseStatus, getQuery as getQuery$1, getRequestWebStream, createApp, createRouter as createRouter$1, toNodeListener, lazyEventHandler, getRouterParam, readBody, getResponseStatusText } from 'file://P:/portfolio-nuxt/node_modules/h3/dist/index.mjs';
+import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, getResponseHeader, createError, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, removeResponseHeader, getResponseStatus, getQuery as getQuery$1, getRequestWebStream, createApp, createRouter as createRouter$1, toNodeListener, lazyEventHandler, getRouterParam, readBody, getRequestIP, getResponseStatusText } from 'file://P:/portfolio-nuxt/node_modules/h3/dist/index.mjs';
 import { escapeHtml } from 'file://P:/portfolio-nuxt/node_modules/@vue/shared/dist/shared.cjs.js';
 import viteNodeEntry_mjs from 'file://P:/portfolio-nuxt/node_modules/@nuxt/vite-builder/dist/vite-node-entry.mjs';
 import { viteNodeFetch } from 'file://P:/portfolio-nuxt/node_modules/@nuxt/vite-builder/dist/vite-node.mjs';
@@ -3787,8 +3787,57 @@ const styles$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
   default: styles
 }, Symbol.toStringTag, { value: 'Module' }));
 
-const profile = {
-  email: "abdelrahmanlatif04@gmail.com"};
+const schema = z.object({
+  // no line breaks: the name is used in mail headers
+  name: z.string().trim().min(2).max(80).regex(/^[^\r\n]+$/),
+  email: z.string().trim().email(),
+  message: z.string().trim().min(10).max(2e3)
+});
+const WINDOW_MS = 10 * 60 * 1e3;
+const MAX_PER_WINDOW = 3;
+const hits = /* @__PURE__ */ new Map();
+function isRateLimited(ip) {
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
+  const limited = recent.length >= MAX_PER_WINDOW;
+  if (!limited) recent.push(now);
+  hits.set(ip, recent);
+  return limited;
+}
+const contact_post = defineEventHandler(async (event) => {
+  const r = schema.safeParse(await readBody(event));
+  if (!r.success) {
+    setResponseStatus(event, 422);
+    return {
+      ok: false,
+      errors: r.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`)
+    };
+  }
+  if (isRateLimited(getRequestIP(event) ?? "unknown")) {
+    setResponseStatus(event, 429);
+    return {
+      ok: false,
+      errors: ["Too many messages. Please try again later."]
+    };
+  }
+  try {
+    await sendContactMail(r.data);
+    return { ok: true };
+  } catch (err) {
+    console.error("Contact mail failed:", err);
+    setResponseStatus(event, 502);
+    return {
+      ok: false,
+      errors: ["Could not send your message. Please try again later."]
+    };
+  }
+});
+
+const contact_post$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
+  __proto__: null,
+  default: contact_post
+}, Symbol.toStringTag, { value: 'Module' }));
+
 const projects = [
   {
     id: "sample",
@@ -3801,29 +3850,6 @@ const projects = [
     links: [{ kind: "repo", url: "https://github.com/3bdellatiif" }]
   }
 ];
-
-const schema = z.object({
-  name: z.string().trim().min(2).max(80),
-  email: z.string().trim().email(),
-  message: z.string().trim().min(10).max(2e3)
-});
-const contact_post = defineEventHandler(async (event) => {
-  const r = schema.safeParse(await readBody(event));
-  if (!r.success) {
-    setResponseStatus(event, 422);
-    return { ok: false, errors: r.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`) };
-  }
-  const { name, email, message } = r.data;
-  const q = (v) => encodeURIComponent(v);
-  return { ok: true, mailto: `mailto:${profile.email}?subject=${q(`Message from ${name}`)}&body=${q(`${message}
-
-${name} <${email}>`)}` };
-});
-
-const contact_post$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
-  __proto__: null,
-  default: contact_post
-}, Symbol.toStringTag, { value: 'Module' }));
 
 const projects_get = defineEventHandler(() => projects.filter((p) => !p.hidden));
 

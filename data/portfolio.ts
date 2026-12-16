@@ -43,7 +43,7 @@ export const socials: SocialLink[] = [
     label: "Website",
     icon: "mdi:web",
     handle: "3bdellatiif.com",
-    url: "https://3bdellatiif.com/",
+    url: "/",
   },
 ];
 export const stack: TechStack[] = [
