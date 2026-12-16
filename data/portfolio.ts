@@ -48,14 +48,24 @@ export const socials: SocialLink[] = [
 ];
 export const stack: TechStack[] = [
   {
-    name: "Markup and styling",
-    items: ["HTML", "CSS", "Tailwind CSS", "Bootstrap CSS"],
+    name: "Programming Languages",
+    items: ["Python", "TypeScript", "JavaScript", "C++", "Java", "SQL"],
   },
-  { name: "Frameworks", items: ["Vue 3", "Nuxt"] },
-  { name: "Backend", items: ["Node.js", "Express"] },
   {
-    name: "Languages",
-    items: ["JavaScript", "TypeScript", "Python", "Java", "C++"],
+    name: "Backend & Databases",
+    items: ["Node.js", "Express.js", "RESTful APIs", "PostgreSQL", "MongoDB"],
+  },
+  {
+    name: "Frontend & UI",
+    items: ["HTML & CSS", "Vue.js", "Nuxt.js", "React.js", "TailwindCSS", "Bootstrap"],
+  },
+  {
+    name: "Core & Practices",
+    items: ["OOP & SOLID", "Data structures", "Algorithms", "Agile & Scrum"],
+  },
+  {
+    name: "Tools",
+    items: ["Git & GitHub", "Jira", "Postman", "Chrome DevTools", "Figma"],
   },
 ];
 export const principles: string[] = [

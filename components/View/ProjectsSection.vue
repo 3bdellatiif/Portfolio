@@ -29,7 +29,7 @@ const { data: projects, error } = await useFetch("/api/projects");
             :src="p.image"
             :alt="p.title"
             loading="lazy"
-            class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+            class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
           />
         </div>
 
