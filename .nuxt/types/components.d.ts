@@ -16,8 +16,11 @@ type LazyComponent<T> = DefineComponent<HydrationStrategies, {}, {}, {}, {}, {},
 interface _GlobalComponents {
   BackToTopBtn: typeof import("../../components/BackToTopBtn.vue")['default']
   ContactForm: typeof import("../../components/ContactForm.vue")['default']
-  HeroSection: typeof import("../../components/HeroSection.vue")['default']
   SceneCanvas: typeof import("../../components/SceneCanvas.client.vue")['default']
+  ViewContactSection: typeof import("../../components/View/ContactSection.vue")['default']
+  ViewHeroSection: typeof import("../../components/View/HeroSection.vue")['default']
+  ViewProjectsSection: typeof import("../../components/View/ProjectsSection.vue")['default']
+  ViewStackSection: typeof import("../../components/View/StackSection.vue")['default']
   NuxtWelcome: typeof import("../../node_modules/nuxt/dist/app/components/welcome.vue")['default']
   NuxtLayout: typeof import("../../node_modules/nuxt/dist/app/components/nuxt-layout")['default']
   NuxtErrorBoundary: typeof import("../../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']
@@ -44,8 +47,11 @@ interface _GlobalComponents {
   NuxtIsland: typeof import("../../node_modules/nuxt/dist/app/components/nuxt-island")['default']
   LazyBackToTopBtn: LazyComponent<typeof import("../../components/BackToTopBtn.vue")['default']>
   LazyContactForm: LazyComponent<typeof import("../../components/ContactForm.vue")['default']>
-  LazyHeroSection: LazyComponent<typeof import("../../components/HeroSection.vue")['default']>
   LazySceneCanvas: LazyComponent<typeof import("../../components/SceneCanvas.client.vue")['default']>
+  LazyViewContactSection: LazyComponent<typeof import("../../components/View/ContactSection.vue")['default']>
+  LazyViewHeroSection: LazyComponent<typeof import("../../components/View/HeroSection.vue")['default']>
+  LazyViewProjectsSection: LazyComponent<typeof import("../../components/View/ProjectsSection.vue")['default']>
+  LazyViewStackSection: LazyComponent<typeof import("../../components/View/StackSection.vue")['default']>
   LazyNuxtWelcome: LazyComponent<typeof import("../../node_modules/nuxt/dist/app/components/welcome.vue")['default']>
   LazyNuxtLayout: LazyComponent<typeof import("../../node_modules/nuxt/dist/app/components/nuxt-layout")['default']>
   LazyNuxtErrorBoundary: LazyComponent<typeof import("../../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']>

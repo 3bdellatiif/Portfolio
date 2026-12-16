@@ -9,7 +9,6 @@ const nav = [['Work', 'projects'], ['Stack', 'stack'], ['Contact', 'contact']] a
   <div class="relative z-10">
     <header class="sticky top-0 z-20 border-b border-line backdrop-blur-md">
       <div class="wrap flex items-center justify-between gap-4 py-3.5">
-        <a href="https://drive.google.com/file/d/14waBTry53JoS634WlrUElVETFNtllCF5/view?usp=sharing" target="_blank">sdsad</a>
         <NuxtLink class="font-display text-lg font-extrabold" to="/">3bdel<span class="text-accent">latiif</span></NuxtLink>
         <nav class="flex items-center gap-2 text-sm">
           <NuxtLink v-for="[label, id] in nav" :key="id" class="hidden px-3 py-1.5 text-muted hover:text-fg sm:block" :to="`/#${id}`">{{ label }}</NuxtLink>

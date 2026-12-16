@@ -3840,15 +3840,36 @@ const contact_post$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProp
 
 const projects = [
   {
-    id: "sample",
-    hidden: true,
-    title: "Sample project",
-    summary: "What it does, for whom.",
-    highlights: ["Key design decision"],
-    metrics: [{ label: "Lighthouse", value: "your score" }],
-    tags: ["Nuxt"],
-    links: [{ kind: "repo", url: "https://github.com/3bdellatiif" }]
+    id: "gitwrapped",
+    title: "GitWrapped",
+    summary: "Year-in-review summary of GitHub activity hosted on Cloudflare Workers.",
+    image: "/images/projects/gitwrapped.png",
+    highlights: [],
+    metrics: [],
+    tags: [],
+    links: [
+      {
+        kind: "live",
+        url: "https://gitwrapped.abdelrahmanlatif04.workers.dev/"
+      },
+      { kind: "code", url: "https://github.com/3bdellatiif/GitWrapped" }
+    ]
   }
+  // {
+  //   id: "captain-mar3y",
+  //   title: "Captain Mar3y",
+  //   hidden: true,
+  //   summary:
+  //     "Fitness coaching web app with nutrition tracking and workout tools.",
+  //   image: "/images/projects/captain-mar3y.png",
+  //   highlights: [],
+  //   metrics: [],
+  //   tags: [],
+  //   links: [
+  //     { kind: "live", url: "https://captain-mar3y.example.com" },
+  //     { kind: "code", url: "https://github.com/3bdellatiif/captain-mar3y" },
+  //   ],
+  // },
 ];
 
 const projects_get = defineEventHandler(() => projects.filter((p) => !p.hidden));

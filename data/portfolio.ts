@@ -63,16 +63,37 @@ export const principles: string[] = [
   "Fast first paint; 3D loads on the client only",
   "Content lives apart from UI",
 ];
-// Array order is display order. Remove `hidden` once the entry is real.
 export const projects: Project[] = [
   {
-    id: "sample",
-    hidden: true,
-    title: "Sample project",
-    summary: "What it does, for whom.",
-    highlights: ["Key design decision"],
-    metrics: [{ label: "Lighthouse", value: "your score" }],
-    tags: ["Nuxt"],
-    links: [{ kind: "repo", url: "https://github.com/3bdellatiif" }],
+    id: "gitwrapped",
+    title: "GitWrapped",
+    summary:
+      "Year-in-review summary of GitHub activity hosted on Cloudflare Workers.",
+    image: "/images/projects/gitwrapped.png",
+    highlights: [],
+    metrics: [],
+    tags: [],
+    links: [
+      {
+        kind: "live",
+        url: "https://gitwrapped.abdelrahmanlatif04.workers.dev/",
+      },
+      { kind: "code", url: "https://github.com/3bdellatiif/GitWrapped" },
+    ],
   },
+  // {
+  //   id: "captain-mar3y",
+  //   title: "Captain Mar3y",
+  //   hidden: true,
+  //   summary:
+  //     "Fitness coaching web app with nutrition tracking and workout tools.",
+  //   image: "/images/projects/captain-mar3y.png",
+  //   highlights: [],
+  //   metrics: [],
+  //   tags: [],
+  //   links: [
+  //     { kind: "live", url: "https://captain-mar3y.example.com" },
+  //     { kind: "code", url: "https://github.com/3bdellatiif/captain-mar3y" },
+  //   ],
+  // },
 ];
