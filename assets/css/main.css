@@ -1,12 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-/* Theme tokens (Tailwind reads these through tailwind.config.ts) */
-:root { color-scheme: light; --bg:#f4f6f5; --surface:#fff; --fg:#16201d; --muted:#55635e; --line:#dbe2df; --accent:#0f6b52; --accent2:#55635e; --on-accent:#fff; --scene-opacity:.65 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#101513; --surface:#18201d; --fg:#e8efec; --muted:#9aaba4; --line:#29332f; --accent:#5fd0a8; --accent2:#9aaba4; --on-accent:#101513; --scene-opacity:.85 } }
-:root[data-theme="dark"] { color-scheme: dark; --bg:#101513; --surface:#18201d; --fg:#e8efec; --muted:#9aaba4; --line:#29332f; --accent:#5fd0a8; --accent2:#9aaba4; --on-accent:#101513; --scene-opacity:.85 }
-
+:root { color-scheme: light; --bg:#e6e8f0; --surface:#f3f4f9; --fg:#141724; --muted:#464c61; --line:#b9bfd3; --accent:#a8421a; --accent2:#3f52c4;; --on-accent:#fff; --scene-opacity:.9 }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#101219; --surface:#181b25; --fg:#e9ebf5; --muted:#9ba1b8; --line:#2a2e3d; --accent:#7d93ff; --accent2:#ff8a5c; --on-accent:#101219; --scene-opacity:.85 } }
+:root[data-theme="dark"] { color-scheme: dark; --bg:#101219; --surface:#181b25; --fg:#e9ebf5; --muted:#9ba1b8; --line:#2a2e3d; --accent:#7d93ff; --accent2:#ff8a5c; --on-accent:#101219; --scene-opacity:.85 }
 @layer base {
   html { @apply scroll-smooth; }
   body { @apply bg-bg font-sans text-fg overflow-x-hidden; }
@@ -24,3 +21,8 @@
   .text-outline { color: transparent; -webkit-text-stroke: 1.5px var(--fg); }
   #scene { @apply pointer-events-none fixed inset-0 h-full w-full; opacity: var(--scene-opacity); }
 }
+.section h2::after {content: "";display: block;width: 3rem;height: 3px;margin-top: .5rem;border-radius: 99px;background: var(--accent2);}
+.chip { border-color: var(--accent2); }
+.btn:hover {background: var(--accent2);border-color: var(--accent2);color: #fff;}
+#projects article:hover { border-color: var(--accent2); }
+::selection {background: var(--accent2);color: #101219;}

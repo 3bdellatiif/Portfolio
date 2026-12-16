@@ -28,7 +28,6 @@ useSeoMeta({ title: `Links, ${profile.first} ${profile.last}` });
           <Icon :name="s.icon" mode="svg" class="h-5 w-5" aria-hidden="true" />
           {{ s.label }}
         </span>
-        <!-- <small class="break-all text-muted">{{ s.handle }}</small> -->
       </a>
     </div>
   </main>

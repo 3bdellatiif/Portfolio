@@ -85,7 +85,7 @@ export function useThreeScene(canvas: Ref<HTMLCanvasElement | null>) {
     const paint = () => {
       const css = getComputedStyle(document.documentElement);
       wireMat.color.set(css.getPropertyValue("--accent").trim());
-      knotMat.color.set(css.getPropertyValue("--fg").trim());
+      knotMat.color.set(css.getPropertyValue("--accent2").trim()); // was --fg
       dotMat.color.set(css.getPropertyValue("--accent2").trim());
       draw();
     };
