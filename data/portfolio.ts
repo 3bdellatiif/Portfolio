@@ -57,7 +57,14 @@ export const stack: TechStack[] = [
   },
   {
     name: "Frontend & UI",
-    items: ["HTML & CSS", "Vue.js", "Nuxt.js", "React.js", "TailwindCSS", "Bootstrap"],
+    items: [
+      "HTML & CSS",
+      "Vue.js",
+      "Nuxt.js",
+      "React.js",
+      "TailwindCSS",
+      "Bootstrap",
+    ],
   },
   {
     name: "Core & Practices",
@@ -78,7 +85,7 @@ export const projects: Project[] = [
     id: "gitwrapped",
     title: "GitWrapped",
     summary:
-      "Year-in-review summary of GitHub activity hosted on Cloudflare Workers.",
+      "an interactive CLI-themed platform designed to make learning and referencing Git & GitHub commands intuitive. It pairs a terminal-style interface with structured notes and essential developer resources. ",
     image: "/images/projects/gitwrapped.png",
     highlights: [],
     metrics: [],

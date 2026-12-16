@@ -3842,7 +3842,7 @@ const projects = [
   {
     id: "gitwrapped",
     title: "GitWrapped",
-    summary: "Year-in-review summary of GitHub activity hosted on Cloudflare Workers.",
+    summary: "an interactive CLI-themed platform designed to make learning and referencing Git & GitHub commands intuitive. It pairs a terminal-style interface with structured notes and essential developer resources. ",
     image: "/images/projects/gitwrapped.png",
     highlights: [],
     metrics: [],
