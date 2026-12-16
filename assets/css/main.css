@@ -4,12 +4,17 @@
 :root { color-scheme: light; --bg:#e6e8f0; --surface:#f3f4f9; --fg:#141724; --muted:#464c61; --line:#b9bfd3; --accent:#a8421a; --accent2:#3f52c4;; --on-accent:#fff; --scene-opacity:.9 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#101219; --surface:#181b25; --fg:#e9ebf5; --muted:#9ba1b8; --line:#2a2e3d; --accent:#7d93ff; --accent2:#ff8a5c; --on-accent:#101219; --scene-opacity:.85 } }
 :root[data-theme="dark"] { color-scheme: dark; --bg:#101219; --surface:#181b25; --fg:#e9ebf5; --muted:#9ba1b8; --line:#2a2e3d; --accent:#7d93ff; --accent2:#ff8a5c; --on-accent:#101219; --scene-opacity:.85 }
+
+@media (max-width: 900px) {
+  canvas { opacity: .25 !important; }
+}
 @layer base {
   html { @apply scroll-smooth; }
   body { @apply bg-bg font-sans text-fg overflow-x-hidden; }
   h2, h3 { @apply font-display font-semibold; }
   :focus-visible { @apply outline outline-2 outline-offset-2 outline-accent; }
 }
+
 /* Custom elements only */
 @layer components {
   .wrap { @apply mx-auto max-w-[1100px] px-4; }
