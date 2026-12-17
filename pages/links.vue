@@ -21,7 +21,7 @@ const flipped = ref(false);
         >
           <!-- Front: profile photo -->
           <img
-            src="https://github.com/3bdellatiif.png?size=200"
+            src="https://github.com/3bdellatiif.png"
             :alt="`${profile.first} ${profile.last}`"
             class="absolute inset-0 aspect-square h-full w-full rounded-full border border-line object-cover [backface-visibility:hidden]"
           />
