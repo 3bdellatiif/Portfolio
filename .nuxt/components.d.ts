@@ -16,7 +16,6 @@ type LazyComponent<T> = DefineComponent<HydrationStrategies, {}, {}, {}, {}, {},
 
 export const BackToTopBtn: typeof import("../components/BackToTopBtn.vue")['default']
 export const ContactForm: typeof import("../components/ContactForm.vue")['default']
-export const SceneCanvas: typeof import("../components/SceneCanvas.client.vue")['default']
 export const ViewContactSection: typeof import("../components/View/ContactSection.vue")['default']
 export const ViewHeroSection: typeof import("../components/View/HeroSection.vue")['default']
 export const ViewProjectsSection: typeof import("../components/View/ProjectsSection.vue")['default']
@@ -47,7 +46,6 @@ export const Body: typeof import("../node_modules/nuxt/dist/head/runtime/compone
 export const NuxtIsland: typeof import("../node_modules/nuxt/dist/app/components/nuxt-island")['default']
 export const LazyBackToTopBtn: LazyComponent<typeof import("../components/BackToTopBtn.vue")['default']>
 export const LazyContactForm: LazyComponent<typeof import("../components/ContactForm.vue")['default']>
-export const LazySceneCanvas: LazyComponent<typeof import("../components/SceneCanvas.client.vue")['default']>
 export const LazyViewContactSection: LazyComponent<typeof import("../components/View/ContactSection.vue")['default']>
 export const LazyViewHeroSection: LazyComponent<typeof import("../components/View/HeroSection.vue")['default']>
 export const LazyViewProjectsSection: LazyComponent<typeof import("../components/View/ProjectsSection.vue")['default']>

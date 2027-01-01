@@ -1,33 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-:root { color-scheme: light; --bg:#e6e8f0; --surface:#f3f4f9; --fg:#141724; --muted:#464c61; --line:#b9bfd3; --accent:#a8421a; --accent2:#3f52c4;; --on-accent:#fff; --scene-opacity:.9 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#101219; --surface:#181b25; --fg:#e9ebf5; --muted:#9ba1b8; --line:#2a2e3d; --accent:#7d93ff; --accent2:#ff8a5c; --on-accent:#101219; --scene-opacity:.85 } }
-:root[data-theme="dark"] { color-scheme: dark; --bg:#101219; --surface:#181b25; --fg:#e9ebf5; --muted:#9ba1b8; --line:#2a2e3d; --accent:#7d93ff; --accent2:#ff8a5c; --on-accent:#101219; --scene-opacity:.85 }
 
-@media (max-width: 900px) {
-  canvas { opacity: .25 !important; }
+/*
+ * Minecraft theme (dark first).
+ * Variable names match tailwind.config.ts.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Roles used by tailwind.config.ts */
+  --bg: #2e2117;
+  --surface: #232328;
+  --fg: #f2f0e8;
+  --muted: #b8b5ad;
+  --line: #5e5e62;
+  --accent: #6cbb3c;
+  --on-accent: #0d1c06;
+  --accent2: #4aedd9;
+
+  /* Blocks and ores */
+  --grass: #6cbb3c;
+  --grass-dark: #3d7a25;
+  --dirt: #866043;
+  --stone: #7d7d7d;
+  --diamond: #4aedd9;
+  --gold: #fcdb5c;
+  --redstone: #ff5c4d;
+
+  /* Page backdrop: darkened dirt blocks */
+  --sky-mid: #271c13;
+  --sky-low: #17100b;
+  --pixels: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 8 8' shape-rendering='crispEdges'><rect x='0' y='0' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='1' y='0' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='2' y='0' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='4' y='0' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='5' y='0' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='6' y='0' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='7' y='0' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='0' y='1' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='1' y='1' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='2' y='1' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='3' y='1' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='4' y='1' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='5' y='1' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='6' y='1' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='7' y='1' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='0' y='2' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='1' y='2' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='2' y='2' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='3' y='2' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='4' y='2' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='2' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='6' y='2' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='7' y='2' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='0' y='3' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='1' y='3' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='4' y='3' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='3' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='6' y='3' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='7' y='3' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='0' y='4' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='1' y='4' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='2' y='4' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='3' y='4' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='4' y='4' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='4' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='6' y='4' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='7' y='4' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='0' y='5' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='1' y='5' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='2' y='5' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='3' y='5' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='4' y='5' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='5' y='5' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='7' y='5' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='0' y='6' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='1' y='6' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='2' y='6' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='4' y='6' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='5' y='6' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='6' y='6' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='7' y='6' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='1' y='7' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='2' y='7' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='3' y='7' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='4' y='7' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='7' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='6' y='7' width='1' height='1' fill='%23fff' opacity='0.03'/></svg>");
 }
+
+/* Overcast day, set by useTheme(). Deliberately dim: no bright whites. */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #a9b7bf;
+  --surface: #c9c6bb;
+  --fg: #1a1916;
+  --muted: #34322d;
+  --line: #6f6c63;
+  --accent: #27501a;
+  --on-accent: #f2f0e8;
+  --accent2: #064a44;
+
+  --grass: #27501a;
+  --grass-dark: #1a370f;
+  --dirt: #6b4c33;
+  --stone: #5f5b54;
+  --diamond: #064a44;
+  --gold: #4f3900;
+  --redstone: #86170f;
+
+  /* Daytime: soft overcast sky fading into moss */
+  --sky-mid: #a7b5b3;
+  --sky-low: #929f80;
+  --pixels: none;
+}
+
 @layer base {
-  html { @apply scroll-smooth; }
-  body { @apply bg-bg font-sans text-fg overflow-x-hidden; }
-  h2, h3 { @apply font-display font-semibold; }
-  :focus-visible { @apply outline outline-2 outline-offset-2 outline-accent; }
+  html {
+    /* Backdrop lives on html so it covers the whole page */
+    background-color: var(--bg);
+    background-image: var(--pixels), linear-gradient(180deg, var(--bg), var(--sky-mid) 60%, var(--sky-low));
+    background-attachment: fixed;
+    background-repeat: repeat, no-repeat;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: "Pixelify Sans", system-ui, sans-serif;
+  }
+
+  ::selection {
+    background-color: var(--grass);
+    color: var(--on-accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  a {
+    text-underline-offset: 4px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 12px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--surface);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--dirt);
+    border-top: 4px solid var(--grass);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
 }
 
-/* Custom elements only */
-@layer components {
-  .wrap { @apply mx-auto max-w-[1100px] px-4; }
-  .btn { @apply inline-flex items-center justify-center rounded-lg border border-line bg-surface px-5 py-2.5 font-medium transition hover:border-accent disabled:opacity-50; }
-  .btn-primary { @apply border-accent bg-accent text-on-accent; }
-  .chip { @apply rounded-lg border border-line bg-surface px-3 py-1 text-sm aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-on-accent; }
-  .field { @apply mt-1 block w-full rounded-lg border border-line bg-surface px-3 py-2; }
-  .section { @apply wrap grid content-start gap-6 border-t border-line py-12 md:grid-cols-[240px_minmax(0,1fr)]; }
-  .text-outline { color: transparent; -webkit-text-stroke: 1.5px var(--fg); }
-  #scene { @apply pointer-events-none fixed inset-0 h-full w-full; opacity: var(--scene-opacity); }
+/* Landscape backdrop, tinted by the theme so text stays readable */
+html,
+:root[data-theme="light"] {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--bg) 60%, transparent) 0 100%),
+    url("/bg.webp");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
 }
-.section h2::after {content: "";display: block;width: 3rem;height: 3px;margin-top: .5rem;border-radius: 99px;background: var(--accent2);}
-.chip { border-color: var(--accent2); }
-.btn:hover {background: var(--accent2);border-color: var(--accent2);color: #fff;}
-#projects article:hover { border-color: var(--accent2); }
-::selection {background: var(--accent2);color: #101219;}
+
+@layer components {
+  .wrap,
+  .section {
+    width: min(100% - 2rem, 68rem);
+    margin-inline: auto;
+  }
+
+  .section {
+    display: grid;
+    gap: 1.5rem;
+    padding-block: 4rem;
+  }
+
+  /* Blocky bevel: light top-left, dark bottom-right */
+  .bevel,
+  .btn,
+  .chip,
+  .block-panel {
+    box-shadow:
+      inset 2px 2px 0 rgb(255 255 255 / 0.18),
+      inset -2px -2px 0 rgb(0 0 0 / 0.45);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.65rem 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: var(--surface);
+    color: var(--fg);
+    border: 2px solid var(--stone);
+  }
+
+  .btn:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* Pressed block */
+  .btn:active {
+    box-shadow:
+      inset 2px 2px 0 rgb(0 0 0 / 0.45),
+      inset -2px -2px 0 rgb(255 255 255 / 0.18);
+  }
+
+  .btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+  }
+
+  .block-panel {
+    background-color: var(--surface);
+    border: 2px solid var(--line);
+  }
+
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 2px var(--grass);
+  }
+
+
+  /* Frosted stone panel */
+  .glass {
+    background-color: color-mix(in srgb, var(--surface) 75%, transparent);
+    border: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+    backdrop-filter: blur(12px);
+  }
+
+  .btn-primary {
+    background-color: var(--accent);
+    color: var(--on-accent);
+    border: 2px solid var(--grass-dark);
+  }
+
+  .btn-primary:hover {
+    filter: brightness(1.15);
+    border-color: var(--grass-dark);
+    color: var(--on-accent);
+  }
+
+  .chip {
+    padding: 0.25rem 0.7rem;
+    font-size: 0.875rem;
+    background-color: color-mix(in srgb, var(--dirt) 30%, transparent);
+    color: var(--gold);
+    border: 1px solid var(--dirt);
+  }
+
+  .field {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.6rem 0.75rem;
+    background-color: color-mix(in srgb, var(--bg) 80%, transparent);
+    color: var(--fg);
+    border: 2px solid var(--line);
+  }
+
+  .field::placeholder {
+    color: var(--muted);
+  }
+
+  .field:focus {
+    border-color: var(--grass);
+  }
+}

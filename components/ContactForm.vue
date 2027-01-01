@@ -11,13 +11,13 @@ async function submit() {
 }
 </script>
 <template>
-  <form class="grid gap-4" @submit.prevent="submit">
+  <form class="block-panel grid gap-4 p-5" @submit.prevent="submit">
     <label>Name<input v-model="form.name" class="field" required autocomplete="name"></label>
     <label>Email<input v-model="form.email" class="field" type="email" required autocomplete="email"></label>
     <label>Message<textarea v-model="form.message" class="field min-h-32" required minlength="10" /></label>
     <button class="btn btn-primary justify-self-start" :disabled="busy">Write the email</button>
     <div aria-live="polite">
-      <a v-if="result?.ok" class="btn" :href="result.mailto">Open email app</a>
+      <a v-if="result?.ok" class="btn btn-primary" :href="result.mailto">Open email app</a>
       <p v-for="e in result && !result.ok ? result.errors : []" :key="e" class="text-sm text-muted">{{ e }}</p>
     </div>
   </form>

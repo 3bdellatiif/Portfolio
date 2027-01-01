@@ -8,7 +8,7 @@ const { data: projects, error } = await useFetch("/api/projects");
     <p v-if="error">Projects could not load. Refresh to try again.</p>
     <div
       v-else-if="!projects?.length"
-      class="rounded-lg border border-line bg-surface p-6"
+      class="block-panel p-6"
     >
       <h3 class="text-xl">Coming soon</h3>
       <p class="text-muted">
@@ -19,7 +19,7 @@ const { data: projects, error } = await useFetch("/api/projects");
       <article
         v-for="p in projects.filter((item) => !item.hidden)"
         :key="p.id"
-        class="group flex flex-col overflow-hidden rounded-lg border border-line bg-surface"
+        class="block-panel group flex flex-col overflow-hidden p-0.5 transition-transform hover:-translate-y-1 motion-reduce:transform-none"
       >
         <div
           v-if="p.image"
@@ -56,6 +56,3 @@ const { data: projects, error } = await useFetch("/api/projects");
     </div>
   </section>
 </template>
-
-
-<style></style>
