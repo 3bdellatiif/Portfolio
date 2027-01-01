@@ -96,6 +96,7 @@ declare global {
   const sanitizeStatusMessage: typeof import('../../node_modules/h3/dist/index').sanitizeStatusMessage
   const sealSession: typeof import('../../node_modules/h3/dist/index').sealSession
   const send: typeof import('../../node_modules/h3/dist/index').send
+  const sendContactMail: typeof import('../../server/utils/mailer').sendContactMail
   const sendError: typeof import('../../node_modules/h3/dist/index').sendError
   const sendIterable: typeof import('../../node_modules/h3/dist/index').sendIterable
   const sendNoContent: typeof import('../../node_modules/h3/dist/index').sendNoContent
@@ -147,3 +148,4 @@ export { defineTask, runTask } from 'nitropack/runtime/internal/task';
 export { defineNitroErrorHandler } from 'nitropack/runtime/internal/error/utils';
 export { buildAssetsURL as __buildAssetsURL, publicAssetsURL as __publicAssetsURL } from 'P:/portfolio-nuxt/node_modules/@nuxt/nitro-server/dist/runtime/utils/paths';
 export { defineAppConfig } from 'P:/portfolio-nuxt/node_modules/@nuxt/nitro-server/dist/runtime/utils/config';
+export { sendContactMail } from 'P:/portfolio-nuxt/server/utils/mailer';

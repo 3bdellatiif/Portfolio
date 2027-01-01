@@ -1,6 +1,9 @@
 export default defineNuxtConfig({
   compatibilityDate: "2026-12-01",
-
+  routeRules: {
+    "/": { prerender: true },
+    "/links": { prerender: true },
+  },
   modules: ["@nuxtjs/tailwindcss", "@nuxt/icon"],
   css: ["~/assets/css/main.css"],
 

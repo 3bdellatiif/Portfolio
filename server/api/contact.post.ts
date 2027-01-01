@@ -1,6 +1,7 @@
 // server/api/contact.post.ts
 import { z } from "zod";
 import type { ContactResult } from "~/types/portfolio";
+import { sendContactMail } from "../utils/mailer";
 
 const schema = z.object({
   // no line breaks: the name is used in mail headers

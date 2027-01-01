@@ -1,13 +1,7 @@
 <script lang="ts" setup>
 import { profile } from "~/data/portfolio";
 
-const title = `${profile.first} ${profile.last}, ${profile.role}`;
-useSeoMeta({
-  title,
-  description: profile.bio,
-  ogTitle: title,
-  ogDescription: profile.bio,
-});
+
 onMounted(() => {
   if (location.hash === "#links") navigateTo("/links", { replace: true });
 });
@@ -19,6 +13,7 @@ const links = [
 
 <template>
   <section id="contact" class="section">
+    <ContactForm />
     <div>
       <h2 class="text-2xl">Let’s talk</h2>
       <div class="flex flex-col">
@@ -33,7 +28,6 @@ const links = [
         </a>
       </div>
     </div>
-    <!-- <ContactForm /> -->
   </section>
 </template>
 

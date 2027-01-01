@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01T08:32:20.821Z",
+  "date": "2027-01-01T12:38:21.755Z",
   "preset": "cloudflare-dev",
   "framework": {
     "name": "nuxt",
@@ -9,9 +9,9 @@
     "nitro": "2.13.6"
   },
   "dev": {
-    "pid": 14844,
+    "pid": 24820,
     "workerAddress": {
-      "socketPath": "\\\\.\\pipe\\nitro-worker-14844-1-1-7227.sock"
+      "socketPath": "\\\\.\\pipe\\nitro-worker-24820-5-5-4819.sock"
     }
   }
 }
