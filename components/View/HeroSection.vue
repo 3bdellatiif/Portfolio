@@ -4,9 +4,11 @@ import { profile } from "~/data/portfolio";
 const splashes = [
   "Open to projects!",
   "Zero any!",
-  "Crafted with Vue!",
+  "Crafted with Nuxt!",
+  "Served hot from the server!",
   "Now with more TypeScript!",
-  "Server-side rendered!",
+  "Made with Love & Nuxt!",
+  '"right"-side rendered!',
 ] as const;
 
 // Start from a fixed line so server and client HTML match, then shuffle.
@@ -20,9 +22,13 @@ onMounted(() => {
 
 <template>
   <div class="start">
-    <div class="wrap flex flex-1 flex-col items-center justify-center py-12 text-center">
+    <div
+      class="wrap flex flex-1 flex-col items-center justify-center py-12 text-center"
+    >
       <div class="relative mb-10">
-        <h1 class="title font-display text-[clamp(3rem,11vw,6.5rem)] font-bold leading-[.95]">
+        <h1
+          class="title font-display text-[clamp(3rem,11vw,6.5rem)] font-bold leading-[.95]"
+        >
           <span class="block">{{ profile.first }}</span>
           <span class="block">{{ profile.last }}</span>
         </h1>
@@ -39,15 +45,20 @@ onMounted(() => {
       <p class="font-display text-2xl text-gold">{{ profile.role }}</p>
       <p class="mt-3 max-w-[52ch] text-muted">{{ profile.bio }}</p>
 
-      <nav aria-label="Start menu" class="mt-8 grid w-full max-w-md grid-cols-2 gap-3">
-        <NuxtLink class="btn col-span-2" to="/#projects">See selected work</NuxtLink>
-        <NuxtLink class="btn col-span-2" to="/#stack">Tools I work with</NuxtLink>
+      <nav
+        aria-label="Start menu"
+        class="mt-8 grid w-full max-w-md grid-cols-2 gap-3"
+      >
+        <NuxtLink class="btn col-span-2" to="/#projects"
+          >See selected work</NuxtLink
+        >
+        <NuxtLink class="btn col-span-2" to="/#stack"
+          >Tools I work with</NuxtLink
+        >
         <NuxtLink class="btn" to="/links">Links</NuxtLink>
         <NuxtLink class="btn" to="/#contact">Get in touch</NuxtLink>
       </nav>
     </div>
-
-    <div class="ground" aria-hidden="true" />
   </div>
 </template>
 
@@ -90,15 +101,6 @@ onMounted(() => {
   to {
     scale: 1.1;
   }
-}
-
-/* A strip of grass over dirt, drawn with gradients */
-.ground {
-  height: 4.5rem;
-  background:
-    linear-gradient(#6cbb3c, #6cbb3c) top / 100% 1rem no-repeat,
-    repeating-linear-gradient(90deg, #3d7a25 0 8px, transparent 8px 24px) 0 1rem / 100% 8px no-repeat,
-    repeating-conic-gradient(#866043 0 25%, #765338 0 50%) 0 0 / 16px 16px;
 }
 
 @media (prefers-reduced-motion: reduce) {

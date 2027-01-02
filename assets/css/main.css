@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -17,7 +17,7 @@
   --fg: #f2f0e8;
   --muted: #b8b5ad;
   --line: #5e5e62;
-  --accent: #6cbb3c;
+  --accent: #0000aa;
   --on-accent: #0d1c06;
   --accent2: #4aedd9;
 
@@ -29,47 +29,44 @@
   --diamond: #4aedd9;
   --gold: #fcdb5c;
   --redstone: #ff5c4d;
-
-  /* Page backdrop: darkened dirt blocks */
-  --sky-mid: #271c13;
-  --sky-low: #17100b;
-  --pixels: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 8 8' shape-rendering='crispEdges'><rect x='0' y='0' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='1' y='0' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='2' y='0' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='4' y='0' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='5' y='0' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='6' y='0' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='7' y='0' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='0' y='1' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='1' y='1' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='2' y='1' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='3' y='1' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='4' y='1' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='5' y='1' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='6' y='1' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='7' y='1' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='0' y='2' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='1' y='2' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='2' y='2' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='3' y='2' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='4' y='2' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='2' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='6' y='2' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='7' y='2' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='0' y='3' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='1' y='3' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='4' y='3' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='3' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='6' y='3' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='7' y='3' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='0' y='4' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='1' y='4' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='2' y='4' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='3' y='4' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='4' y='4' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='4' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='6' y='4' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='7' y='4' width='1' height='1' fill='%23fff' opacity='0.03'/><rect x='0' y='5' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='1' y='5' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='2' y='5' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='3' y='5' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='4' y='5' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='5' y='5' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='7' y='5' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='0' y='6' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='1' y='6' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='2' y='6' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='4' y='6' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='5' y='6' width='1' height='1' fill='%23000' opacity='0.08'/><rect x='6' y='6' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='7' y='6' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='1' y='7' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='2' y='7' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='3' y='7' width='1' height='1' fill='%23000' opacity='0.28'/><rect x='4' y='7' width='1' height='1' fill='%23fff' opacity='0.07'/><rect x='5' y='7' width='1' height='1' fill='%23000' opacity='0.16'/><rect x='6' y='7' width='1' height='1' fill='%23fff' opacity='0.03'/></svg>");
 }
 
-/* Overcast day, set by useTheme(). Deliberately dim: no bright whites. */
+/* Sunset, set by useTheme(): warm panels and pale text over the scene */
 :root[data-theme="light"] {
-  color-scheme: light;
+  color-scheme: dark;
 
-  --bg: #a9b7bf;
-  --surface: #c9c6bb;
-  --fg: #1a1916;
-  --muted: #34322d;
-  --line: #6f6c63;
-  --accent: #27501a;
-  --on-accent: #f2f0e8;
-  --accent2: #064a44;
+  --bg: #3d2b40;
+  --surface: #4a3548;
+  --fg: #fff8ec;
+  --muted: #f0dfd2;
+  --line: #8a6a72;
+  --accent: #8fd45a; /*6cbb3c*/
+  --on-accent: #10200a;
+  --accent2: #6ff5e4;
 
-  --grass: #27501a;
-  --grass-dark: #1a370f;
-  --dirt: #6b4c33;
-  --stone: #5f5b54;
-  --diamond: #064a44;
-  --gold: #4f3900;
-  --redstone: #86170f;
+  --grass: #8fd45a;
+  --grass-dark: #3d7a25;
+  --dirt: #b0825c;
+  --stone: #a08c92;
+  --diamond: #6ff5e4;
+  --gold: #ffe27a;
+  --redstone: #ff8a7a;
+}
 
-  /* Daytime: soft overcast sky fading into moss */
-  --sky-mid: #a7b5b3;
-  --sky-low: #929f80;
-  --pixels: none;
+/* Keeps pale text readable over the bright part of the sky */
+:root[data-theme="light"] body {
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.6);
+}
+
+:root[data-theme="light"] .btn-primary {
+  text-shadow: none;
 }
 
 @layer base {
   html {
-    /* Backdrop lives on html so it covers the whole page */
-    background-color: var(--bg);
-    background-image: var(--pixels), linear-gradient(180deg, var(--bg), var(--sky-mid) 60%, var(--sky-low));
-    background-attachment: fixed;
-    background-repeat: repeat, no-repeat;
+    /* Plain backdrop for the pages without the 3D scene */
+    background: var(--bg)
+      linear-gradient(var(--bg), color-mix(in srgb, var(--bg) 85%, black));
     scroll-behavior: smooth;
   }
 
@@ -77,9 +74,14 @@
     min-height: 100vh;
     color: var(--fg);
     -webkit-font-smoothing: antialiased;
+    background-image: url("/bg.jpg");
+    background-repeat: repeat;
+    background-size: 320px;
   }
 
-  h1, h2, h3 {
+  h1,
+  h2,
+  h3 {
     font-family: "Pixelify Sans", system-ui, sans-serif;
   }
 
@@ -115,17 +117,6 @@
       scroll-behavior: auto;
     }
   }
-}
-
-/* Landscape backdrop, tinted by the theme so text stays readable */
-html,
-:root[data-theme="light"] {
-  background-image:
-    linear-gradient(color-mix(in srgb, var(--bg) 60%, transparent) 0 100%),
-    url("/bg.webp");
-  background-size: cover;
-  background-position: center bottom;
-  background-repeat: no-repeat;
 }
 
 @layer components {
@@ -185,19 +176,6 @@ html,
     border: 2px solid var(--line);
   }
 
-  .text-outline {
-    color: transparent;
-    -webkit-text-stroke: 2px var(--grass);
-  }
-
-
-  /* Frosted stone panel */
-  .glass {
-    background-color: color-mix(in srgb, var(--surface) 75%, transparent);
-    border: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
-    backdrop-filter: blur(12px);
-  }
-
   .btn-primary {
     background-color: var(--accent);
     color: var(--on-accent);
@@ -213,7 +191,7 @@ html,
   .chip {
     padding: 0.25rem 0.7rem;
     font-size: 0.875rem;
-    background-color: color-mix(in srgb, var(--dirt) 30%, transparent);
+    background-color: color-mix(in srgb, var(--dirt) 60%, transparent);
     color: var(--gold);
     border: 1px solid var(--dirt);
   }

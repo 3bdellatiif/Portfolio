@@ -1,13 +1,12 @@
 <script lang="ts" setup>
 import { profile } from "~/data/portfolio";
 
-
 onMounted(() => {
   if (location.hash === "#links") navigateTo("/links", { replace: true });
 });
 const links = [
   { href: "mailto:" + profile.email, content: profile.email },
-  { href: "/resume.pdf", content: "Check my CV" },
+  // { href: "/resume.pdf", content: "Check my CV" },
 ];
 </script>
 

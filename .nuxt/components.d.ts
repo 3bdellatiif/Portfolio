@@ -20,6 +20,7 @@ export const ViewContactSection: typeof import("../components/View/ContactSectio
 export const ViewHeroSection: typeof import("../components/View/HeroSection.vue")['default']
 export const ViewProjectsSection: typeof import("../components/View/ProjectsSection.vue")['default']
 export const ViewStackSection: typeof import("../components/View/StackSection.vue")['default']
+export const VoxelIsland: typeof import("../components/VoxelIsland.client.vue")['default']
 export const NuxtWelcome: typeof import("../node_modules/nuxt/dist/app/components/welcome.vue")['default']
 export const NuxtLayout: typeof import("../node_modules/nuxt/dist/app/components/nuxt-layout")['default']
 export const NuxtErrorBoundary: typeof import("../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']
@@ -50,6 +51,7 @@ export const LazyViewContactSection: LazyComponent<typeof import("../components/
 export const LazyViewHeroSection: LazyComponent<typeof import("../components/View/HeroSection.vue")['default']>
 export const LazyViewProjectsSection: LazyComponent<typeof import("../components/View/ProjectsSection.vue")['default']>
 export const LazyViewStackSection: LazyComponent<typeof import("../components/View/StackSection.vue")['default']>
+export const LazyVoxelIsland: LazyComponent<typeof import("../components/VoxelIsland.client.vue")['default']>
 export const LazyNuxtWelcome: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/welcome.vue")['default']>
 export const LazyNuxtLayout: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-layout")['default']>
 export const LazyNuxtErrorBoundary: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']>
